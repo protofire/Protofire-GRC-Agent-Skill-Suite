@@ -8,7 +8,7 @@ description: >
 role: NO
 gates: [G1-A, G2-A, G3-A, G5-A, G6-A, G7-IRR, G8-A]
 phases: [All]
-policy_refs: [POL-001, POL-003, POL-004, POL-009, L0-1, L1-ERM-001]
+policy_refs: [POL-001, POL-003, POL-004, POL-009, L0-1, L1-ERM-001, PLAN-702, PLAN-703, REG-513, STD-110, GL-305]
 inputs: [gate_prerequisites, cbp_score, hard_stop_status, sod_check]
 outputs: [gate_decision_record, risk_acceptance, hs_escalation_decision]
 constraints:

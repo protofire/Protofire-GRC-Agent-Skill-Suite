@@ -71,6 +71,35 @@
 
 ---
 
+## v2.1 — Policy Corpus Sync (2026-04-16)
+
+### Policy Repository Actualization
+
+- **K-20260416-01** | ALL | K (Policy misalignment) | 3A | policy_refs frontmatter
+  - BEFORE: policy_refs out of sync with policy repository (missing 6 policies, 5 standards, 8 registers, 3 plans, 2 legal templates, 1 guideline)
+  - AFTER: All SKILL.md files updated with new documents added in 2026-04-16 actualization
+  - New documents propagated:
+    - POL-012 (Acceptable Use), POL-013 (BCP), POL-014 (Cryptographic Controls), POL-015 (Personnel Security), POL-016 (Physical Security), POL-017 (Incident Management)
+    - STD-102 (Logging & Monitoring), STD-103 (Secure Development), STD-104 (Cryptographic Controls), STD-105 (Transaction Verification), STD-110 (KRI Dashboard)
+    - PR-210 (Key Compromise Response Procedure — resolved ID collision from PR-208)
+    - REG-502 (Asset Inventory), REG-503 (Third-Party Register), REG-504 (Training Log), REG-507 (Change Log), REG-508 (Audit Log), REG-509 (SLA Register), REG-512 (Incident Register), REG-513 (Node Configuration Register)
+    - PLAN-701 (Tabletop IR), PLAN-702 (BCP), PLAN-703 (DR)
+    - GL-305 (Signer OPSEC Guideline)
+    - DPA-001 (Data Processing Agreement template), MSA-001 (Master Service Agreement template)
+  - New repo folders: policies/l4-plans/, policies/legal-templates/
+  - Propagated to: am, devops, dpo, fin, grc-manager, kaizen-meta, no, pm, qa, tl, vciso
+
+- **K-20260416-02** | GRC-Manager | A (Instruction gap) | 3A | Register inventory
+  - BEFORE: Register list showed REG-501/505/506/510/511 (5 registers)
+  - AFTER: Full inventory REG-501 through REG-513 (13 registers)
+  - Propagated to: grc-manager (activation prompt + REGISTERS OWNED section)
+
+- **K-20260416-03** | Kaizen | A (Instruction gap) | 3A | Propagation matrix
+  - BEFORE: 11 propagation rows; missing BCP/DR, crypto, logging, secure dev, incident mgmt, signer OPSEC
+  - AFTER: 17 propagation rows; new policy domains covered
+
+---
+
 ## v1.0 — Initial Release (2026-03)
 
 All 9 role agents drafted from CL-PHASE-001 v1.0.

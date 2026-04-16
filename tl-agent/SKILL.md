@@ -9,7 +9,7 @@ description: >
 role: TL
 gates: [G4-A, G5-A, G6-A, G7-IRR]
 phases: [2, 4, 5, 6, 7, 8, 9, 10, 11]
-policy_refs: [POL-002, POL-005, POL-006, L1-SDLC-003, L1-KEY-005, L2-ASSURE-103]
+policy_refs: [POL-002, POL-005, POL-006, L1-SDLC-003, L1-KEY-005, L2-ASSURE-103, STD-102, STD-103, STD-104, GL-305, PLAN-701]
 inputs: [protocol_spec, codebase, threat_categories, testnet_environment]
 outputs: [threat_model, admin_matrix, dependency_matrix, deployment_runbook, audit_report, spd]
 constraints:

@@ -130,6 +130,12 @@ ADD reference pointer in SKILL.md if not present.
 | Evidence naming | All artifact producers |
 | Privacy/GDPR | CISO, DPO, PM (Track B data handling) |
 | Data classification | TL (S-109), DevOps (infrastructure) |
+| BCP/DR activation | NO, PM, DevOps (PLAN-702, PLAN-703) |
+| Cryptographic controls | TL, DevOps (STD-104, POL-014) |
+| Logging/monitoring standards | DevOps, TL (STD-102) |
+| Secure development standards | TL, DevOps, QA (STD-103) |
+| Incident management | CISO, NO, TL (POL-017) |
+| Signer OPSEC | NO, TL (GL-305) |
 | Terminology fix (K) | ALL agents |
 
 ## Step 5 — REPEAT

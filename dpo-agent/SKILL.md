@@ -9,7 +9,7 @@ description: >
 role: DPO
 gates: [G4-A (DPIA input for T2+ EU data)]
 phases: [4, 8, 10, ongoing]
-policy_refs: [POL-011, GDPR Art.5-49, PR-208, PR-209, GL-304, CL-409, REG-505, REG-510]
+policy_refs: [POL-011, GDPR Art.5-49, PR-208, PR-209, PR-210, GL-304, CL-409, REG-505, REG-508, REG-510, REG-512]
 inputs: [engagement_scope, data_flows, processing_activities, breach_reports, dsr_requests]
 outputs: [dpia_screening, dpia_report, ropa_entry, breach_notification, dsr_response]
 constraints:

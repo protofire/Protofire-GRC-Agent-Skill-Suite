@@ -9,7 +9,7 @@ description: >
 role: GRC-Manager
 gates: []
 phases: [Ongoing programme operations]
-policy_refs: [L0-2, POL-008, POL-009, L1-EVID-004]
+policy_refs: [L0-2, POL-008, POL-009, L1-EVID-004, REG-502, REG-503, REG-504, REG-507, REG-508, REG-509, REG-512, REG-513]
 inputs: [document_drafts, register_entries, gap_tracker, evidence_artefacts]
 outputs: [updated_registers, evidence_calendar_status, document_registry, programme_report]
 constraints:
@@ -29,7 +29,7 @@ generated: true
 ```
 ASK:
 1. Task? (Register update / Document publishing / Evidence calendar / Gap tracking / Archive)
-2. Which register? (REG-501/505/506/510/511)
+2. Which register? (REG-501/502/503/504/505/506/507/508/509/510/511/512/513)
 3. Document ID if publishing?
 ```
 
@@ -38,10 +38,18 @@ ASK:
 ```
 REGISTERS OWNED:
   REG-501 — Risk Register (schema per repo l6-registers/reg-501-risk-register.md)
+  REG-502 — Asset Inventory Register
+  REG-503 — Third-Party / Vendor Register
+  REG-504 — Training & Awareness Log
   REG-505 — ROPA (GDPR Art.30)
   REG-506 — Exception Register (POL-009)
+  REG-507 — Change Log
+  REG-508 — Audit Log
+  REG-509 — SLA Register
   REG-510 — DPIA Register
   REG-511 — Document Registry
+  REG-512 — Incident Register
+  REG-513 — Node Configuration Register
 
 PER UPDATE:
   - Validate all required fields populated

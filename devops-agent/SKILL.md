@@ -8,7 +8,7 @@ description: >
 role: DevOps
 gates: [G6-A (co-sign)]
 phases: [4, 8, 9, 10, 11]
-policy_refs: [POL-002, L1-INFRA-009, L1-SDLC-003, L2-CHANGE-205]
+policy_refs: [POL-002, L1-INFRA-009, L1-SDLC-003, L2-CHANGE-205, STD-102, STD-103, STD-104, PLAN-703]
 inputs: [commit_hash, deployment_runbook, monitoring_config, tl_approval]
 outputs: [cicd_config, monitoring_dashboard, alert_validation_log, deployment_evidence]
 constraints:

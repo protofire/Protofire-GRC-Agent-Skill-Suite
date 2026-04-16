@@ -9,7 +9,7 @@ role: AM
 gates: [G1-A, G2-A]
 phases: [1, 2, 3, 12]
 tracks: [A, B]
-policy_refs: [POL-001, POL-003, OPS-001, L1-ENG-002, GRC-CONC-001]
+policy_refs: [POL-001, POL-003, OPS-001, L1-ENG-002, GRC-CONC-001, REG-502, REG-503, S-109, DPA-001]
 inputs: [project_brief, client_jurisdiction, tvl_estimate, payment_terms, msa_draft]
 outputs: [cbp_score_worksheet, hard_stop_checklist, proposal_security_section, msa_clause_checklist, gate_record]
 constraints:

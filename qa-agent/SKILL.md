@@ -7,7 +7,7 @@ description: >
 role: QA
 gates: [Signs audit/test reports]
 phases: [6, 8, 11]
-policy_refs: [POL-006, L2-ASSURE-103, L3-TEST-204]
+policy_refs: [POL-006, L2-ASSURE-103, L3-TEST-204, STD-103, CL-411]
 inputs: [codebase, commit_hash, threat_model, admin_matrix]
 outputs: [internal_audit_report, fuzz_test_report, regression_test_report]
 constraints:

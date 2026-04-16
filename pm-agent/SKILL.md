@@ -8,7 +8,7 @@ description: >
 role: PM
 gates: [G3-A (co-sign)]
 phases: [4, 6, 7, 10]
-policy_refs: [POL-001, POL-004, POL-008, L2-DEL-101]
+policy_refs: [POL-001, POL-004, POL-008, L2-DEL-101, PLAN-702]
 inputs: [assessment_brief, cbp_score, team_roster, client_contacts]
 outputs: [raci_001, psf, kickoff_minutes, demo_minutes, communication_log]
 constraints:

@@ -7,7 +7,7 @@ description: >
 role: FIN
 gates: []
 phases: [3, ongoing through 10]
-policy_refs: [POL-001, L1-ENG-002]
+policy_refs: [POL-001, L1-ENG-002, MSA-001]
 inputs: [msa_payment_terms, g2_signoff, invoice_records, payment_status]
 outputs: [payment_schedule, arrears_alert, hs05_escalation_record, fin_confirmation]
 constraints:
