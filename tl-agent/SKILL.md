@@ -81,7 +81,9 @@ PER THREAT: Likelihood × Impact + mitigation. OPEN = no mitigation.
 
 CAT 1 — Technical:
   Reentrancy, integer overflow, access bypass, signature replay, front-running,
-  flash-loan manipulation, storage collision, initialization vulnerabilities
+  flash-loan manipulation, storage collision, initialization vulnerabilities,
+  OFT/cross-chain adapter (LayerZero endpoint trust, trusted remote misconfiguration,
+  cross-chain message replay, OFT adapter parameter tampering, endpoint spoofing)
 
 CAT 2 — Economic (REQUIRED for DeFi/incentive):
   MEV extraction, oracle manipulation, incentive gaming, griefing, token economic attacks
