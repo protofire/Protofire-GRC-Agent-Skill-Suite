@@ -5,7 +5,7 @@
 **Phases covered:** 1–12 · 42 checklist steps · Track A + Track B
 **Deployment target:** Claude.ai Projects
 **Integrations:** Google Drive · Slack · GitHub/GitLab · ClickUp
-**Last synced:** 2026-04-16 (v2.1 — see `kaizen-meta-agent/kaizen-changelog.md`)
+**Last synced:** 2026-07-15 (v2.2 — 2026 H1 threat delta + reviewed PR #1; see `kaizen-meta-agent/kaizen-changelog.md`)
 
 ---
 
@@ -40,6 +40,9 @@
 9. **DPIA mandatory** for T2+ engagements with EU personal data (POL-011 §6.1 · CL-409)
 10. **Breach to CISO within 4h; supervisory authority within 72h** (POL-011 §8 · PR-208)
 11. **Key Compromise response** — PR-210 (separate from breach notification PR-208)
+12. **HS-08** — undecodable/mismatched/stale authorization or unattested/mobile signer endpoint: do not sign; non-waivable except decoded emergency pause path
+13. **HS-09** — unverified high-risk counterparty/token/collateral: block onboarding, listing and limit increase; non-waivable
+14. **High-risk transaction** — CL-414 + transaction-intent record + pending-authorization inventory required
 
 ---
 
@@ -62,7 +65,7 @@ Four optimization targets: **A** Triggering · **B** Decision logic · **C** Ins
 | Procedures | L2-DEL-101, L2-RISK-102, L2-ASSURE-103, L2-INC-201, L2-VULN-202, L2-ACCESS-203, L2-CHANGE-205, PR-208, PR-209, PR-210 |
 | Guidelines | GL-304, GL-305, L3-TEST-204 |
 | Plans | PLAN-701 (Tabletop IR), PLAN-702 (BCP), PLAN-703 (DR) |
-| Checklists | CL-PHASE-001, CL-409, CL-411 |
+| Checklists | CL-PHASE-001, CL-409, CL-411, CL-414 |
 | Registers | REG-501–513 |
 | Legal templates | DPA-001, MSA-001 |
 | Foundation | L0-1, L0-2, L0-4, L0-5, GRC-MASTER-001, GRC-PF-001, L1-ERM-001, L1-SDLC-003, L1-KEY-005 |

@@ -9,7 +9,7 @@ description: >
 role: TL
 gates: [G4-A, G5-A, G6-A, G7-IRR]
 phases: [2, 4, 5, 6, 7, 8, 9, 10, 11]
-policy_refs: [POL-002, POL-005, POL-006, L1-SDLC-003, L1-KEY-005, L2-ASSURE-103, STD-102, STD-103, STD-104, GL-305, PLAN-701]
+policy_refs: [POL-002, POL-005, POL-006, POL-007, L1-SDLC-003, L1-KEY-005, L2-ASSURE-103, STD-102, STD-103, STD-104, STD-105, S-115, GL-305, CL-414, PLAN-701]
 inputs: [protocol_spec, codebase, threat_categories, testnet_environment]
 outputs: [threat_model, admin_matrix, dependency_matrix, deployment_runbook, audit_report, spd]
 constraints:
@@ -94,7 +94,14 @@ CAT 3 — Governance:
 
 CAT 4 — Human failure:
   Key loss, phishing of admin holder, wrong address in deploy, missing timelock,
-  untested pause function
+  untested pause function, signer endpoint/zero-click compromise, durable-nonce or
+  stale pre-authorization misuse, long-con counterparty infiltration
+
+2026 OPERATIONAL OVERLAY:
+  - Transaction intent/payload binding and pending authorization lifecycle
+  - Fake token/collateral provenance, manufactured history, self/wash trading
+  - Withdrawal velocity/limit escalation and pause/circuit-breaker bypass
+  - Invisible Unicode/bidi code and unverified IDE/dependency provenance
 
 IF Cat 1 OPEN items THEN resolve before G5-A
 IF DeFi/bridge AND Cat 2 incomplete THEN block(G4-A)
@@ -199,6 +206,10 @@ FULL runbook must complete without failures before Phase 9.
 ```
 PRE-EXECUTION:
   - [ ] G7-IRR Record signed (NO + TL + CISO — ALL THREE)
+  - [ ] CL-414 complete; live payload hash matches transaction-intent record
+  - [ ] Pending authorizations are zero or individually current, single-purpose and ≤1h
+  - [ ] Signer endpoint attestation current; no mobile signing/approval
+  - [ ] Withdrawal velocity, exposure limits, pause/circuit breaker tested
   - [ ] Production monitoring live
   - [ ] Deployer (DevOps) + Approver (TL) in contact
 

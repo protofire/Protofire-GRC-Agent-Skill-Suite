@@ -1,5 +1,11 @@
 # Kaizen Changelog — Protofire GRC Agent Suite v2.0
 
+## v2.2 — 2026 H1 Threat Delta and PR #1 Review (2026-07-15)
+
+- **K-20260715-01** | ALL | D/K | Added HS-08 transaction authorization/endpoint integrity and HS-09 counterparty/collateral verification; propagated CL-414 and 2026 operational threat tests to AM, PM, TL, QA, DevOps, CISO and NO.
+- **K-20260715-02** | GRC-Manager | A/K | Integrated the useful validation, STOP, supersession verification and reporting structure from external PR #1. Corrected the PR's inherited register mapping to the canonical repository map: REG-502 Vendor, REG-503 Asset, REG-504 Change, REG-507 Training, REG-508 Access, REG-509 Incident, REG-512 Evidence Calendar.
+- **K-20260715-03** | Kaizen | A | Added propagation rules for transaction authorization, nonce lifecycle, counterparty/collateral admission and threat-intelligence control deltas.
+
 ## v2.0 — Major Audit (2026-04-08)
 
 ### Structural Changes

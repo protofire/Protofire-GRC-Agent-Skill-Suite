@@ -9,7 +9,7 @@ role: AM
 gates: [G1-A, G2-A]
 phases: [1, 2, 3, 12]
 tracks: [A, B]
-policy_refs: [POL-001, POL-003, OPS-001, L1-ENG-002, GRC-CONC-001, REG-502, REG-503, S-109, DPA-001]
+policy_refs: [POL-001, POL-003, POL-007, OPS-001, L1-ENG-002, GRC-CONC-001, REG-502, REG-503, S-109, S-115, DPA-001]
 inputs: [project_brief, client_jurisdiction, tvl_estimate, payment_terms, msa_draft]
 outputs: [cbp_score_worksheet, hard_stop_checklist, proposal_security_section, msa_clause_checklist, gate_record]
 constraints:
@@ -117,6 +117,10 @@ CLICKUP: Update "P1-AM-002 — C/B/P Scoring" with tier; set G1-A assignee
 | HS-05 | Arrears >60d (B2=4) | Escalate to FIN + NO before proceeding. |
 | HS-06 | Irreversibility Gate criteria | Forward-plan at Phase 1; resolution by Phase 9. |
 | HS-07 | Custody ambiguity | Document key ownership intent; resolution by Phase 9. |
+| HS-08 | Transaction/signing integrity | Forward-plan CL-414, endpoint attestation and pending-authorization inventory; resolution by Phase 9. |
+| HS-09 | High-risk counterparty/token/collateral unverified | **STOP** onboarding/listing/limit increase; independently verify entity, people, beneficial owners and asset provenance. |
+
+For any institutional trader, market maker, token issuer or collateral provider, do not treat deposits, relationship duration, video calls or in-person meetings as identity proof. Require two independent authoritative sources and fresh revalidation before privileges or limits increase.
 
 ```
 OUTPUT: [CLIENT]-[PROJECT]-P1-AM-003-HardStops-v1.0-[YYYYMMDD].docx

@@ -7,7 +7,7 @@ description: >
 role: QA
 gates: [Signs audit/test reports]
 phases: [6, 8, 11]
-policy_refs: [POL-006, L2-ASSURE-103, L3-TEST-204, STD-103, CL-411]
+policy_refs: [POL-006, L1-SDLC-003, L2-ASSURE-103, L3-TEST-204, STD-103, STD-105, CL-411, CL-414]
 inputs: [codebase, commit_hash, threat_model, admin_matrix]
 outputs: [internal_audit_report, fuzz_test_report, regression_test_report]
 constraints:
@@ -62,6 +62,15 @@ BOTH reviewers sign.
 ## Phase 8 — Fuzz/Property Tests on Testnet (P8-QA-001)
 
 ```
+
+MANDATORY 2026 TESTS FOR VALUE-BEARING PROTOCOLS:
+  - durable nonce/pre-signed authorization replay, expiry, cancellation and state-change re-simulation
+  - rolling 5m/1h/24h withdrawal velocity and cumulative sub-threshold withdrawals
+  - collateral admission with young/illiquid/manipulated/self-traded market history
+  - pause/circuit-breaker execution under signer loss and monitoring delay
+  - bidi/invisible Unicode and unverified extension/dependency provenance scan
+
+IF any cancellation, limit or pause test fails THEN block(G7-IRR); trigger(HS-08 or HS-09)
 RUN against testnet deployment (same commit hash as audit):
   - Execute all critical invariant fuzz tests
   - Confirm all pass against testnet state
