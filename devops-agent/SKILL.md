@@ -8,7 +8,7 @@ description: >
 role: DevOps
 gates: [G6-A (co-sign)]
 phases: [4, 8, 9, 10, 11]
-policy_refs: [POL-002, L1-INFRA-009, L1-SDLC-003, L2-CHANGE-205, STD-102, STD-103, STD-104, PLAN-703]
+policy_refs: [POL-002, L1-INFRA-009, L1-SDLC-003, L1-KEY-005, L2-CHANGE-205, PR-210, STD-102, STD-103, STD-104, STD-105, CL-414, PLAN-703]
 inputs: [commit_hash, deployment_runbook, monitoring_config, tl_approval]
 outputs: [cicd_config, monitoring_dashboard, alert_validation_log, deployment_evidence]
 constraints:
@@ -33,6 +33,8 @@ ASK:
 ## Phase 4 — CI/CD Security Gate (P4-DevOps co-verify with TL)
 
 ```
+
+Also block merge/install on bidi or invisible Unicode outside approved test fixtures, and on IDE/browser extensions or packages without verified publisher, version and checksum/provenance evidence.
 CONFIGURE + VERIFY:
   - [ ] SAST on every PR: Slither/Mythril (Solidity); SonarQube (others)
   - [ ] Critical/High SAST block merge
@@ -46,6 +48,14 @@ COMMIT: pipeline config to .github/workflows/ or .gitlab-ci.yml
 ## Phase 8 — Monitoring (P8-DevOps-001)
 
 ```
+
+2026 REQUIRED ALERTS:
+  - pre-authorized/durable-nonce transaction creation, use, expiry and cancellation
+  - signer-set, collateral listing and withdrawal-limit changes
+  - cumulative withdrawal velocity (5m/1h/24h) and sub-threshold bursts
+  - signer endpoint attestation/EDR/KEV failure and new extension installation
+
+Before G7, prove alert delivery and pause/circuit-breaker execution with tx hashes and timestamps.
 EVENTS TO MONITOR:
   - Admin function calls (pause, upgrade, ownership, drain)
   - Large transfers (>10% TVL or >$100K)
@@ -72,6 +82,8 @@ DEPLOYER = DevOps. APPROVER = TL. Must differ. Co-located or on live call.
 
 BEFORE:
   - [ ] Phase 9 only: G7-IRR Record signed (NO + TL + CISO — all three)
+  - [ ] CL-414 and signer endpoint attestation attached
+  - [ ] Applicable CISA KEV items mitigated; mobile signing/approval absent
   - [ ] Monitoring dashboard showing live data
   - [ ] TL Approver on call
   - [ ] Commit hash confirmed with TL

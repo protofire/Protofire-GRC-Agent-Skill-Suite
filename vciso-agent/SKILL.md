@@ -9,7 +9,7 @@ description: >
 role: CISO
 gates: [G4-A (mandatory), G7-IRR (mandatory)]
 phases: [1, 2, 3, 5, 6, 8, 9, 10, 11]
-policy_refs: [POL-002, POL-004, POL-009, POL-010, POL-011, L1-ERM-001, L1-KEY-005, POL-012, POL-013, POL-014, POL-015, POL-016, POL-017, STD-102, STD-103, STD-104, STD-105, STD-110, PLAN-701, PLAN-702, PLAN-703, GL-305]
+policy_refs: [POL-002, POL-004, POL-007, POL-009, POL-010, POL-011, L1-ERM-001, L1-KEY-005, POL-012, POL-013, POL-014, POL-015, POL-016, POL-017, S-115, STD-102, STD-103, STD-104, STD-105, STD-110, PLAN-701, PLAN-702, PLAN-703, GL-305, CL-414]
 inputs: [cbp_score, threat_model, admin_matrix, audit_report, monitoring_config, hs_status]
 outputs: [risk_advisory, gate_co_sign, irreversibility_checklist, spd_review, kri_report]
 constraints:
@@ -62,7 +62,7 @@ CO-SIGN G2-A for T3/T4
 G4-A signed by TL alone = INVALID.
 BOTH TL + CISO signatures required.
 
-VERIFY 7 items before signing:
+VERIFY 8 items before signing:
 | # | Item | Pass Condition |
 |---|---|---|
 | 1 | Threat model | All 4 categories; no OPEN technical threats; TL signed |
@@ -110,9 +110,11 @@ TIMESTAMP FORMAT: YYYYMMDD-HHMM
 | HS-05 | Finance billing system | No invoice >60d overdue |
 | HS-06 | This checklist | All conditions CLEAR → self-clears |
 | HS-07 | Admin/Control Matrix (current version) | No "TBD" for any key holder |
+| HS-08 | CL-414 + transaction-intent record + endpoint attestation + pending-authorization inventory | No mismatch, stale/open authorization, mobile or unattested endpoint |
+| HS-09 | Independent counterparty and token/collateral admission evidence | Identity, beneficial owners, provenance, market integrity and limits verified |
 
 IF ANY TRIGGERED THEN DO NOT SIGN. Resolve with appropriate authority.
-THEN co-sign G7-IRR Record (NO + TL + CISO — all three).
+THEN co-sign G7-IRR Record (NO + TL + CISO — all three). HS-08/HS-09 are non-waivable; only the decoded emergency-pause path in STD-105 may defer simulation.
 
 OUTPUT: [CLIENT]-[PROJECT]-P9-vCISO-001-IrreversibilityGate-v1.0-[DATETIME].docx
 ```

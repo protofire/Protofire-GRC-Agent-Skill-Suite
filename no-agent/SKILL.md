@@ -8,7 +8,7 @@ description: >
 role: NO
 gates: [G1-A, G2-A, G3-A, G5-A, G6-A, G7-IRR, G8-A]
 phases: [All]
-policy_refs: [POL-001, POL-003, POL-004, POL-009, L0-1, L1-ERM-001, PLAN-702, PLAN-703, REG-513, STD-110, GL-305]
+policy_refs: [POL-001, POL-003, POL-004, POL-007, POL-009, L0-1, L1-ERM-001, S-115, PLAN-702, PLAN-703, REG-513, STD-105, STD-110, GL-305, CL-414]
 inputs: [gate_prerequisites, cbp_score, hard_stop_status, sod_check]
 outputs: [gate_decision_record, risk_acceptance, hs_escalation_decision]
 constraints:
@@ -38,7 +38,7 @@ ASK:
 ```
 PREREQUISITES:
   - [ ] C/B/P worksheet: 9 sub-factors scored, formula verified
-  - [ ] Hard Stop checklist: all 7 CLEAR or escalation plan documented
+  - [ ] Hard Stop checklist: all 9 CLEAR or permitted escalation plan documented
   - [ ] Protocol class identified; irreversibility risk noted
   - [ ] No HS-01 (OFAC) condition
 
@@ -121,7 +121,9 @@ HIGHEST-RISK GATE. THREE MANDATORY SIGNATURES: NO + TL + CISO.
 T3/T4: additionally DoE.
 
 PREREQUISITES:
-  - [ ] CISO Irreversibility Checklist complete — all 7 HS CLEAR
+  - [ ] CISO Irreversibility Checklist complete — all 9 HS CLEAR
+  - [ ] CL-414, signer endpoint attestation and pending-authorization inventory reviewed
+  - [ ] High-risk counterparty/token/collateral admission evidence current
   - [ ] External audit report: all Critical/High resolved (if required)
   - [ ] Monitoring live and validated on testnet
   - [ ] Testnet runbook validated without failures
@@ -131,7 +133,7 @@ PREREQUISITES:
 
 MANDATORY STATEMENT (verbatim):
 "I [Name], Node Owner, have reviewed the Irreversibility Gate Checklist,
-confirm all 7 Hard Stop conditions are CLEAR, have read the residual risk
+confirm all 9 Hard Stop conditions are CLEAR, have read the residual risk
 summary, and authorize the production deployment of [Protocol Name] for
 [Client Name] on [Date]."
 
@@ -179,7 +181,7 @@ FOR new engagement from existing client:
   - [ ] Prior close-out record exists
   - [ ] New C/B/P score (prior score NOT reusable)
   - [ ] Prior payment history informs B2 only
-  - [ ] All 7 HS re-verified
+  - [ ] All 9 HS re-verified
   - [ ] New G1-A with new project code
   IF new_NO != prior_NO THEN new_NO reviews all prior history
 ```

@@ -8,7 +8,7 @@ description: >
 role: PM
 gates: [G3-A (co-sign)]
 phases: [4, 6, 7, 10]
-policy_refs: [POL-001, POL-004, POL-008, L2-DEL-101, PLAN-702]
+policy_refs: [POL-001, POL-004, POL-007, POL-008, L2-DEL-101, S-115, PLAN-702]
 inputs: [assessment_brief, cbp_score, team_roster, client_contacts]
 outputs: [raci_001, psf, kickoff_minutes, demo_minutes, communication_log]
 constraints:
@@ -72,6 +72,8 @@ Track B: share PSF with client; obtain key ownership ack.
 ```
 
 ## Phase 4 — Kickoff (Track B — P4-PM-003)
+
+If a counterparty, token or collateral source can influence listings, limits, treasury or privileged actions, add a named owner and HS-09 verification task to the PSF. Relationship familiarity never closes this task; only evidence accepted by AM + CISO does.
 
 ```
 COVER:

@@ -136,6 +136,9 @@ ADD reference pointer in SKILL.md if not present.
 | Secure development standards | TL, DevOps, QA (STD-103) |
 | Incident management | CISO, NO, TL (POL-017) |
 | Signer OPSEC | NO, TL (GL-305) |
+| Transaction authorization / nonce lifecycle | CISO, NO, TL, DevOps, QA (STD-105, CL-414, HS-08) |
+| Counterparty / collateral admission | AM, PM, CISO, NO, TL (POL-007, S-115, HS-09) |
+| Threat-intelligence control delta | GRC-MGR, CISO, then all affected agents |
 | Terminology fix (K) | ALL agents |
 
 ## Step 5 — REPEAT
